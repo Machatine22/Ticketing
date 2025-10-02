@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ticketing System</title>
+</head>
+<body>
+    <h1>Upload Car Image</h1>
+    <form action="/upload" method="POST" enctype="multipart/form-data">
+        <label>Car Image:</label>
+        <input type="file" name="image" required><br><br>
+        <label>Location:</label>
+        <input type="text" name="location" placeholder="Maputo"><br><br>
+        <button type="submit">Upload</button>
+    </form>
+    <br>
+    <a href="/tickets">View Tickets</a>
+</body>
+</html>
